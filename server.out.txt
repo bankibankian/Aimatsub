@@ -1,0 +1,7 @@
+
+  ╔══════════════════════════════════════════════╗
+  ║     AIMATSUB VTU Platform Server             ║
+  ║     Running on http://localhost:3000          ║
+  ╚══════════════════════════════════════════════╝
+  
+MongoDB Connected: localhost
